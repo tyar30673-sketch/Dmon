@@ -1,0 +1,25 @@
+{
+  "name": "htauk-pote-htee",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web"
+  },
+  "keywords": [],
+  "author": "Lottery Support",
+  "license": "MIT",
+  "description": "ထောက်ပို့ထီ - Lottery Support App",
+  "dependencies": {
+    "@types/react": "^19.2.15",
+    "@types/react-native": "^0.72.8",
+    "better-sqlite3": "^12.10.0",
+    "drizzle-orm": "^0.45.2",
+    "expo": "^56.0.6",
+    "react-native": "^0.85.3",
+    "react-native-web": "^0.21.2",
+    "typescript": "^6.0.3"
+  }
+}
